@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "swash"]
 	path = swash
-	url = https://github.com/cran/swash
+	url = https://github.com/geowieland/swash_official
